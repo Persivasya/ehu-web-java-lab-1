@@ -1,0 +1,16 @@
+/home/persivasya/persivasya/code/projects/ehu/web-java/lab-one/src/main/java/com/example/App.java
+/home/persivasya/persivasya/code/projects/ehu/web-java/lab-one/src/main/java/com/example/ConsoleApp.java
+/home/persivasya/persivasya/code/projects/ehu/web-java/lab-one/src/main/java/com/example/command/Command.java
+/home/persivasya/persivasya/code/projects/ehu/web-java/lab-one/src/main/java/com/example/command/DeleteCommand.java
+/home/persivasya/persivasya/code/projects/ehu/web-java/lab-one/src/main/java/com/example/command/GetAllCommand.java
+/home/persivasya/persivasya/code/projects/ehu/web-java/lab-one/src/main/java/com/example/command/GetCommand.java
+/home/persivasya/persivasya/code/projects/ehu/web-java/lab-one/src/main/java/com/example/command/PostCommand.java
+/home/persivasya/persivasya/code/projects/ehu/web-java/lab-one/src/main/java/com/example/command/PutCommand.java
+/home/persivasya/persivasya/code/projects/ehu/web-java/lab-one/src/main/java/com/example/command/SelectCommand.java
+/home/persivasya/persivasya/code/projects/ehu/web-java/lab-one/src/main/java/com/example/handler/PostsHandler.java
+/home/persivasya/persivasya/code/projects/ehu/web-java/lab-one/src/main/java/com/example/handler/ResourceHandler.java
+/home/persivasya/persivasya/code/projects/ehu/web-java/lab-one/src/main/java/com/example/handler/TodosHandler.java
+/home/persivasya/persivasya/code/projects/ehu/web-java/lab-one/src/main/java/com/example/handler/UsersHandler.java
+/home/persivasya/persivasya/code/projects/ehu/web-java/lab-one/src/main/java/com/example/http/ApiClient.java
+/home/persivasya/persivasya/code/projects/ehu/web-java/lab-one/src/main/java/com/example/json/JsonUtils.java
+/home/persivasya/persivasya/code/projects/ehu/web-java/lab-one/src/main/java/com/example/model/Todo.java
